@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manadi Funded — Your Skills. Our Capital.</title>
+<meta name="description" content="Prop firm forex/CFD din Timișoara. Evaluare într-un singur pas, profit share până la 90%, reguli transparente. Plus academie de trading pentru începători și avansați.">
+<style>
+:root{
+  --bg:#0a1120;
+  --bg-2:#0e1729;
+  --card:#111d33;
+  --card-2:#16243d;
+  --lime:#d6e15f;
+  --lime-2:#c3d24e;
+  --lime-soft:#e6ee8f;
+  --text:#e8edf5;
+  --text-dim:#95a3b8;
+  --line:rgba(214,225,95,.14);
+  --line-soft:rgba(255,255,255,.07);
+  --shadow:0 24px 70px -30px rgba(0,0,0,.8);
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+h1,h2,h3,.display{font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--lime);margin-bottom:14px}
+section{padding:92px 0;position:relative}
+a{color:inherit}
+
+/* grid background texture */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);
+  background-size:54px 54px;mask-image:radial-gradient(circle at 50% 0,black,transparent 70%);
+}
+header,section,footer{position:relative;z-index:1}
+
+/* ---------- NAV ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(10,17,32,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.nav-brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.12rem}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:var(--card);color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:1.15rem;border:1px solid var(--lime);box-shadow:inset 0 0 0 3px rgba(214,225,95,.1)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--text);opacity:.75;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-actions{display:flex;gap:12px;align-items:center}
+.lang{display:flex;border:1px solid var(--line-soft);border-radius:99px;overflow:hidden;font-size:.78rem;font-weight:700}
+.lang button{background:none;border:none;padding:7px 13px;cursor:pointer;color:var(--text);opacity:.5;transition:.2s}
+.lang button.active{background:var(--lime);color:var(--bg);opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:700;font-size:.9rem;text-decoration:none;padding:11px 22px;border-radius:99px;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--lime);color:var(--bg);box-shadow:0 8px 26px -8px rgba(214,225,95,.55)}
+.btn-primary:hover{background:var(--lime-soft);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--line-soft);color:var(--text)}
+.btn-ghost:hover{border-color:var(--lime)}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;font-size:1.5rem;color:var(--text)}
+
+/* ---------- HERO ---------- */
+.hero{padding:64px 0 54px;overflow:hidden;background:radial-gradient(900px 460px at 82% -8%,rgba(214,225,95,.09),transparent 60%),radial-gradient(700px 380px at 5% 10%,rgba(47,163,156,.06),transparent 55%)}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:99px;padding:9px 18px;font-size:.85rem;color:var(--text-dim);margin-bottom:30px}
+.hero-badge .dot{width:8px;height:8px;border-radius:99px;background:var(--lime);box-shadow:0 0 0 0 rgba(214,225,95,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(214,225,95,.5)}70%{box-shadow:0 0 0 9px rgba(214,225,95,0)}100%{box-shadow:0 0 0 0 rgba(214,225,95,0)}}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5rem);margin-bottom:24px}
+.hero h1 .lime{color:var(--lime)}
+.hero p.lead{font-size:1.18rem;max-width:620px;color:var(--text-dim);margin:0 auto 34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+.hero-inner{text-align:center;max-width:820px;margin:0 auto}
+
+/* hero stat pills */
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:820px;margin:54px auto 0}
+.hstat{background:var(--card);border:1px solid var(--line-soft);border-radius:16px;padding:22px 16px;text-align:center;transition:.25s}
+.hstat:hover{border-color:var(--line)}
+.hstat b{display:block;font-size:1.9rem;font-weight:800;color:var(--lime)}
+.hstat span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-dim)}
+
+/* ---------- STRIP ---------- */
+.strip{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:22px 0;background:var(--bg-2)}
+.strip-inner{display:flex;align-items:center;justify-content:center;gap:30px;flex-wrap:wrap;color:var(--text-dim);font-size:.9rem}
+.strip-inner span{display:flex;align-items:center;gap:8px}
+.strip-inner b{color:var(--lime)}
+
+/* ---------- SEC HEAD ---------- */
+.sec-head{max-width:660px;margin-bottom:52px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
+.sec-head p{font-size:1.08rem;color:var(--text-dim)}
+
+/* ---------- FEATURES ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:30px;transition:.28s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line)}
+.card-ico{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;background:rgba(214,225,95,.12);color:var(--lime);font-size:1.4rem}
+.card h3{font-size:1.2rem;margin-bottom:10px}
+.card p{color:var(--text-dim);font-size:.97rem}
+
+/* ---------- HOW / STEPS ---------- */
+.alt{background:var(--bg-2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:32px}
+.step-n{font-size:2.6rem;font-weight:800;color:var(--lime);line-height:1;margin-bottom:14px}
+.step h3{font-size:1.22rem;margin-bottom:10px}
+.step p{color:var(--text-dim);font-size:.96rem}
+
+/* ---------- RULES TABLE ---------- */
+.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.rulebox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:30px}
+.rulebox h3{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:1.25rem;margin-bottom:22px}
+.rrow{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft);font-size:.96rem}
+.rrow:last-child{border-bottom:none}
+.rrow .k{color:var(--text-dim)}
+.rrow .v{font-weight:700;text-align:right}
+.rrow .v.hl{color:var(--lime)}
+.note-box{background:rgba(214,225,95,.06);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:20px}
+.note-box h4{color:var(--lime);font-size:.98rem;margin-bottom:8px}
+.note-box p{color:var(--text-dim);font-size:.9rem}
+
+/* ---------- PLANS ---------- */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line-soft);border-radius:18px;padding:30px 24px;display:flex;flex-direction:column;position:relative;transition:.28s}
+.plan:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--line)}
+.plan.feat{border:2px solid var(--lime);background:linear-gradient(180deg,var(--card-2),var(--card))}
+.plan-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--lime);color:var(--bg);font-weight:800;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 15px;border-radius:99px}
+.plan-size{font-size:2rem;font-weight:800;color:var(--lime);margin-bottom:4px}
+.plan-name{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim);margin-bottom:18px}
+.plan-fee{font-size:1.5rem;font-weight:800;margin-bottom:2px}
+.plan-fee span{font-size:.85rem;font-weight:500;color:var(--text-dim)}
+.plan-per{font-size:.78rem;color:var(--text-dim);margin-bottom:20px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:24px;flex:1}
+.plan li{display:flex;gap:9px;font-size:.88rem;color:var(--text)}
+.plan li::before{content:"✓";color:var(--lime);font-weight:800;flex-shrink:0}
+.plan .btn{justify-content:center;width:100%}
+
+/* ---------- PLATFORMS ---------- */
+.plats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plat{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:30px;text-align:center;transition:.28s}
+.plat:hover{transform:translateY(-4px);border-color:var(--line)}
+.plat-badge{width:66px;height:66px;border-radius:16px;margin:0 auto 18px;display:grid;place-items:center;background:rgba(214,225,95,.1);color:var(--lime);font-weight:800;font-size:1.3rem;border:1px solid var(--line)}
+.plat h3{font-size:1.3rem;margin-bottom:10px}
+.plat p{color:var(--text-dim);font-size:.94rem}
+
+/* ---------- FOUNDER ---------- */
+.founder-card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:44px;max-width:760px;margin:0 auto;position:relative;overflow:hidden}
+.founder-card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at 100% 0,rgba(214,225,95,.08),transparent 60%)}
+.founder-av{width:92px;height:92px;border-radius:99px;background:rgba(214,225,95,.12);border:2px solid var(--lime);color:var(--lime);display:grid;place-items:center;font-size:2.4rem;font-weight:800;margin-bottom:24px;position:relative}
+.founder-name{font-size:2rem;margin-bottom:6px;position:relative}
+.founder-role{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:22px;position:relative}
+.founder-card p{color:var(--text-dim);font-size:1.02rem;margin-bottom:18px;position:relative}
+.founder-quote{border-left:3px solid var(--lime);padding-left:20px;font-size:1.35rem;font-weight:700;color:var(--lime-soft);position:relative}
+
+/* ---------- INSTRUCTOR / ACADEMY ---------- */
+.academy-split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.academy-list{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.academy-list li{display:flex;gap:14px;align-items:flex-start}
+.academy-list .n{flex-shrink:0;width:30px;height:30px;border-radius:8px;background:rgba(214,225,95,.12);color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.academy-list b{display:block;margin-bottom:2px}
+.academy-list span{color:var(--text-dim);font-size:.94rem}
+.academy-visual{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow)}
+.course-row{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line-soft)}
+.course-row:last-child{border-bottom:none}
+.course-row .ct{font-weight:700}
+.course-row .cd{font-size:.82rem;color:var(--text-dim)}
+.course-lvl{font-size:.72rem;font-weight:700;padding:4px 11px;border-radius:99px;background:rgba(214,225,95,.12);color:var(--lime)}
+
+/* ---------- ACCORDION ---------- */
+.acc{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.acc-item{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;overflow:hidden}
+.acc-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:1.02rem;color:var(--text)}
+.acc-q .modn{color:var(--lime);margin-right:12px;font-variant-numeric:tabular-nums}
+.acc-ico{transition:transform .3s;flex-shrink:0;color:var(--lime);font-size:1.2rem}
+.acc-item.open .acc-ico{transform:rotate(45deg)}
+.acc-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc-a-inner{padding:0 24px 22px;color:var(--text-dim);font-size:.97rem}
+
+/* ---------- RISK ---------- */
+.risk{background:#130f04;border-top:3px solid var(--lime)}
+.risk .wrap{max-width:900px}
+.risk h3{color:var(--lime);font-size:1.05rem;letter-spacing:.05em;margin-bottom:14px;text-transform:uppercase}
+.risk p{color:#d8cfa8;font-size:.92rem;margin-bottom:12px}
+
+/* ---------- CTA ---------- */
+.cta-final{text-align:center;background:radial-gradient(700px 300px at 50% 0,rgba(214,225,95,.1),transparent 60%)}
+.cta-final h2{font-size:clamp(2.1rem,4.4vw,3.2rem);margin-bottom:16px;max-width:720px;margin-left:auto;margin-right:auto}
+.cta-final p{font-size:1.12rem;color:var(--text-dim);max-width:560px;margin:0 auto 30px}
+
+/* ---------- LEGAL PAGES ---------- */
+.legal{display:none;padding-top:50px}
+.legal.show{display:block}
+.legal-body{max-width:820px;margin:0 auto}
+.legal-body h1{font-size:2.2rem;margin-bottom:8px}
+.legal-updated{color:var(--text-dim);font-size:.85rem;margin-bottom:36px}
+.legal-body h2{font-size:1.3rem;color:var(--lime);margin:34px 0 12px}
+.legal-body h3{font-size:1.05rem;margin:22px 0 8px}
+.legal-body p,.legal-body li{color:var(--text-dim);font-size:.97rem;margin-bottom:12px}
+.legal-body ul{margin:0 0 14px 22px}
+.legal-body li{margin-bottom:7px}
+.legal-back{display:inline-flex;align-items:center;gap:8px;color:var(--lime);text-decoration:none;font-weight:700;font-size:.9rem;margin-bottom:30px;cursor:pointer;background:none;border:none;padding:0}
+.site-view.hide{display:none}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--bg-2);padding:60px 0 28px;border-top:1px solid var(--line-soft)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;margin-bottom:42px}
+.foot-brand p{color:var(--text-dim);font-size:.9rem;margin-top:14px;max-width:280px}
+.foot-col h4{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
+.foot-col a{display:block;text-decoration:none;color:var(--text);opacity:.65;font-size:.9rem;margin-bottom:9px;transition:opacity .2s;cursor:pointer}
+.foot-col a:hover{opacity:1}
+.foot-bottom{border-top:1px solid var(--line-soft);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--text-dim);font-size:.8rem}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:920px){
+  .grid-3,.steps,.plats,.rules-grid,.academy-split{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav-links{position:fixed;inset:70px 0 auto 0;background:var(--bg);flex-direction:column;padding:24px;gap:18px;border-bottom:1px solid var(--line-soft);transform:translateY(-130%);transition:transform .3s;z-index:50}
+  .nav-links.open{transform:none}
+  .nav-toggle{display:block}
+  section{padding:66px 0}
+}
+@media(max-width:540px){.plans,.foot-grid,.hero-stats{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="nav-brand" onclick="showSite();scrollTo({top:0})" style="cursor:pointer">
+      <span class="brand-mark">M</span><span>Manadi Funded</span>
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#how" data-t="nav_how">Cum funcționează</a>
+      <a href="#rules" data-t="nav_rules">Reguli</a>
+      <a href="#plans" data-t="nav_plans">Conturi</a>
+      <a href="#academy" data-t="nav_academy">Academie</a>
+      <a href="#founder" data-t="nav_founder">Fondator</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang">
+        <button data-lang="ro" class="active">RO</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="#plans" class="btn btn-primary" data-t="nav_cta">Start Evaluation</a>
+      <button class="nav-toggle" id="navtoggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="site-view" id="siteview">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-badge reveal"><span class="dot"></span><span data-t="hero_badge">Manadi Funded · Powered by Manadi Trading Club · Timișoara, Romania</span></div>
+    <h1 class="reveal" data-t="hero_h1">Your Skills.<br><span class="lime">Our Capital.</span></h1>
+    <p class="lead reveal" data-t="hero_lead">Dovedește-ți edge-ul pe Forex/CFD printr-o singură evaluare clară. Treci, primești finanțare, tranzacționezi cu capitalul Manadi Funded și păstrezi majoritatea profitului. Reguli transparente, fără capcane ascunse.</p>
+    <div class="hero-cta reveal">
+      <a href="#plans" class="btn btn-primary" data-t="hero_cta1">🚀 Start Your Evaluation</a>
+      <a href="#how" class="btn btn-ghost" data-t="hero_cta2">See How It Works →</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="hstat"><b>10%</b><span data-t="hs1">Profit Target</span></div>
+      <div class="hstat"><b>5%</b><span data-t="hs2">Daily Loss Limit</span></div>
+      <div class="hstat"><b>6%</b><span data-t="hs3">Max Drawdown</span></div>
+      <div class="hstat"><b>20:1</b><span data-t="hs4">Leverage (Forex)</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-inner">
+    <span>🛡️ <b data-t="strip_1">Reguli transparente</b></span>
+    <span>📍 <span data-t="strip_2">Timișoara, Romania</span></span>
+    <span>📈 <span data-t="strip_3">Forex/CFD</span></span>
+    <span>💻 MatchTrader · cTrader · DXTrade</span>
+    <span>💰 <span data-t="strip_4">Profit Share până la 90%</span></span>
+  </div>
+</div>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="why_eyebrow">De ce Manadi Funded</div>
+      <h2 data-t="why_h2">Construit diferit</h2>
+      <p data-t="why_p">O prop firm condusă de o persoană reală, într-un oraș real, cu transparență totală.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="card-ico">👤</div>
+        <h3 data-t="why1_h">Fondator real, chip real</h3>
+        <p data-t="why1_p">Manadi este o figură publică, activă pe toate canalele de social media. Fără anonimat offshore, fără companie-fantomă. Știi mereu cine este în spatele Manadi Funded.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-ico">📍</div>
+        <h3 data-t="why2_h">Bazat în România</h3>
+        <p data-t="why2_p">Manadi Funded este operat de Manadi Trading Club, cu sediul în Timișoara, România. Transparent, local și responsabil.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-ico">💬</div>
+        <h3 data-t="why3_h">Ai o problemă? O rezolvăm.</h3>
+        <p data-t="why3_p">Acces direct la suport. Fără plimbat de colo-colo. Dacă ai o problemă, Manadi Funded o rezolvă direct. Asta e stilul Manadi.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-ico">📋</div>
+        <h3 data-t="why4_h">Reguli clare, simple</h3>
+        <p data-t="why4_p">Evaluare într-un singur pas. Fără capcane ascunse. Aceleași reguli pe contul de Evaluare și pe cel Funded — știi exact unde te afli în orice moment.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-ico">📊</div>
+        <h3 data-t="why5_h">Dashboard în timp real</h3>
+        <p data-t="why5_p">Dashboard-ul tău de trader actualizează metricile aproximativ la fiecare 60 de secunde. Monitorizează drawdown, profit target și starea contului fără surprize.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-ico">⚡</div>
+        <h3 data-t="why6_h">Livrare rapidă</h3>
+        <p data-t="why6_p">După ce treci KYC și semnezi Trader Agreement-ul, primești contul funded în 24–48 de ore lucrătoare. Fără întârzieri inutile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="how_eyebrow">Proces într-un singur pas</div>
+      <h2 data-t="how_h2">Cum obții finanțarea</h2>
+      <p data-t="how_p">O evaluare într-o singură fază — fără pași în plus, fără a doua ghiceală. Treci o dată, tranzacționezi cu capitalul nostru.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <h3 data-t="how1_h">Alege mărimea contului</h3>
+        <p data-t="how1_p">Selectează dintre conturi de la $10K la $200K. Alege nivelul care se potrivește stilului tău și apetitului de risc. Plătești taxa unică de evaluare și primești acces instant.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">02</div>
+        <h3 data-t="how2_h">Treci evaluarea într-un pas</h3>
+        <p data-t="how2_p">Atinge target-ul de 10% profit menținând pierderea zilnică sub 5% și rămânând peste nivelul de 6% max trailing drawdown. Fără zile minime de trading. Fără limită de timp.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">03</div>
+        <h3 data-t="how3_h">Primești finanțare & ești plătit</h3>
+        <p data-t="how3_p">Completezi verificarea KYC și semnezi Trader Agreement-ul. Primești contul funded în 24–48 de ore lucrătoare. Tranzacționezi fără profit target și ceri retrageri la fiecare 30 de zile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="rules_eyebrow">Reguli de trading</div>
+      <h2 data-t="rules_h2">Sumar reguli</h2>
+      <p data-t="rules_p">Aceleași reguli se aplică atât pentru contul de Evaluare cât și pentru cel Funded — cu excepția faptului că Contul Funded nu are profit target.</p>
+    </div>
+    <div class="rules-grid">
+      <div class="rulebox reveal">
+        <h3>🎯 <span data-t="ra_h">Reguli Evaluare</span></h3>
+        <div class="rrow"><span class="k" data-t="ra1_k">Profit Target</span><span class="v hl" data-t="ra1_v">10% din balanța inițială</span></div>
+        <div class="rrow"><span class="k" data-t="ra2_k">Daily Loss Limit</span><span class="v" data-t="ra2_v">5% (Hard Breach)</span></div>
+        <div class="rrow"><span class="k" data-t="ra3_k">Max Trailing Drawdown</span><span class="v" data-t="ra3_v">6% din high-water (Hard Breach)</span></div>
+        <div class="rrow"><span class="k" data-t="ra4_k">Inactivity Limit</span><span class="v" data-t="ra4_v">30 zile consecutive (Hard Breach)</span></div>
+        <div class="rrow"><span class="k" data-t="ra5_k">Minimum Trading Days</span><span class="v" data-t="ra5_v">Niciunul</span></div>
+        <div class="rrow"><span class="k" data-t="ra6_k">Maximum Time Limit</span><span class="v" data-t="ra6_v">Niciunul</span></div>
+        <div class="rrow"><span class="k" data-t="ra7_k">Leverage (Forex/Metals)</span><span class="v" data-t="ra7_v">Până la 1:20</span></div>
+        <div class="rrow"><span class="k" data-t="ra8_k">Flat pentru weekend</span><span class="v" data-t="ra8_v">Da — închide până 3:45 PM EST Vin (Soft Breach)</span></div>
+      </div>
+      <div class="rulebox reveal">
+        <h3>💼 <span data-t="rf_h">Reguli Cont Funded</span></h3>
+        <div class="rrow"><span class="k" data-t="rf1_k">Profit Target</span><span class="v hl" data-t="rf1_v">Niciunul — tranzacționează liber</span></div>
+        <div class="rrow"><span class="k" data-t="rf2_k">Daily Loss Limit</span><span class="v" data-t="rf2_v">5% (Hard Breach)</span></div>
+        <div class="rrow"><span class="k" data-t="rf3_k">Max Trailing Drawdown</span><span class="v" data-t="rf3_v">6% — se blochează la balanța inițială după 6% câștig</span></div>
+        <div class="rrow"><span class="k" data-t="rf4_k">Inactivity Limit</span><span class="v" data-t="rf4_v">30 zile consecutive (Hard Breach)</span></div>
+        <div class="rrow"><span class="k" data-t="rf5_k">Profit Share (Standard)</span><span class="v hl" data-t="rf5_v">75% către trader</span></div>
+        <div class="rrow"><span class="k" data-t="rf6_k">Profit Share (Add-on)</span><span class="v hl" data-t="rf6_v">90% către trader</span></div>
+        <div class="rrow"><span class="k" data-t="rf7_k">Withdrawal Frequency</span><span class="v" data-t="rf7_v">Prima oricând; apoi la 30 zile</span></div>
+        <div class="rrow"><span class="k" data-t="rf8_k">Account Delivery</span><span class="v" data-t="rf8_v">24–48 ore lucrătoare după KYC</span></div>
+      </div>
+    </div>
+    <div class="note-box reveal">
+      <h4 data-t="note1_h">Daily Loss Limit — cum se calculează:</h4>
+      <p data-t="note1_p">Se resetează zilnic la 5:00 PM EST. Se calculează din valoarea mai mare dintre balanța sau equity-ul de închidere din ziua precedentă. Dacă ai avut poziții profitabile deschise la resetare, se folosește equity-ul — adică limita e mai mare. O scădere de 5% din acea valoare este nivelul tău de breach pentru sesiunea următoare.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans" class="alt">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="plans_eyebrow">Planuri One-Step</div>
+      <h2 data-t="plans_h2">Alege mărimea contului</h2>
+      <p data-t="plans_p">Toate planurile împart aceleași reguli one-step. Un singur profit target. O singură fază de evaluare. Start trading.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <div class="plan-size">$10K</div>
+        <div class="plan-name" data-t="pl_starter">Starter</div>
+        <div class="plan-fee">€89 <span data-t="pl_fee">taxă evaluare</span></div>
+        <div class="plan-per" data-t="pl_once">plată unică</div>
+        <ul>
+          <li data-t="pl_c1">Profit target 10%</li>
+          <li data-t="pl_c2">Profit share 75–90%</li>
+          <li data-t="pl_c3">Levier până la 1:20</li>
+          <li data-t="pl_c4">Fără limită de timp</li>
+        </ul>
+        <a href="#" class="btn btn-ghost" data-t="pl_btn">Start Evaluation</a>
+      </div>
+      <div class="plan feat reveal">
+        <div class="plan-badge" data-t="pl_pop">Popular</div>
+        <div class="plan-size">$50K</div>
+        <div class="plan-name" data-t="pl_pro">Pro</div>
+        <div class="plan-fee">€279 <span data-t="pl_fee">taxă evaluare</span></div>
+        <div class="plan-per" data-t="pl_once">plată unică</div>
+        <ul>
+          <li data-t="pl_c1">Profit target 10%</li>
+          <li data-t="pl_c2">Profit share 75–90%</li>
+          <li data-t="pl_c3">Levier până la 1:20</li>
+          <li data-t="pl_c4">Fără limită de timp</li>
+        </ul>
+        <a href="#" class="btn btn-primary" data-t="pl_btn">Start Evaluation</a>
+      </div>
+      <div class="plan reveal">
+        <div class="plan-size">$100K</div>
+        <div class="plan-name" data-t="pl_elite">Elite</div>
+        <div class="plan-fee">€499 <span data-t="pl_fee">taxă evaluare</span></div>
+        <div class="plan-per" data-t="pl_once">plată unică</div>
+        <ul>
+          <li data-t="pl_c1">Profit target 10%</li>
+          <li data-t="pl_c2">Profit share 75–90%</li>
+          <li data-t="pl_c3">Levier până la 1:20</li>
+          <li data-t="pl_c4">Fără limită de timp</li>
+        </ul>
+        <a href="#" class="btn btn-ghost" data-t="pl_btn">Start Evaluation</a>
+      </div>
+      <div class="plan reveal">
+        <div class="plan-size">$200K</div>
+        <div class="plan-name" data-t="pl_master">Master</div>
+        <div class="plan-fee">€899 <span data-t="pl_fee">taxă evaluare</span></div>
+        <div class="plan-per" data-t="pl_once">plată unică</div>
+        <ul>
+          <li data-t="pl_c1">Profit target 10%</li>
+          <li data-t="pl_c2">Profit share 75–90%</li>
+          <li data-t="pl_c3">Levier până la 1:20</li>
+          <li data-t="pl_c4">Fără limită de timp</li>
+        </ul>
+        <a href="#" class="btn btn-ghost" data-t="pl_btn">Start Evaluation</a>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:.85rem;color:var(--text-dim)" data-t="plans_foot">Taxele afișate sunt orientative. Taxa de evaluare este unică și se rambursează conform Trader Agreement-ului.</p>
+  </div>
+</section>
+
+<!-- PLATFORMS -->
+<section id="platforms">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="plat_eyebrow">Platforme suportate</div>
+      <h2 data-t="plat_h2">Tranzacționează pe platforma ta</h2>
+      <p data-t="plat_p">Manadi Funded este integrat cu trei platforme de top din industrie pentru trading Forex/CFD.</p>
+    </div>
+    <div class="plats">
+      <div class="plat reveal">
+        <div class="plat-badge">MT</div>
+        <h3>MatchTrader</h3>
+        <p data-t="plat1_p">Platformă modernă web & mobile. Execuție rapidă cu informații complete despre simboluri — click pe simbol pentru a extinde, selectează „Info" pentru orele de trading.</p>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-badge">cT</div>
+        <h3>cTrader</h3>
+        <p data-t="plat2_p">Platformă profesională multi-asset. Navighează la Symbol Window și derulează pentru a vedea „Market Hours" pentru instrumentul selectat.</p>
+      </div>
+      <div class="plat reveal">
+        <div class="plat-badge">DX</div>
+        <h3>DXTrade</h3>
+        <p data-t="plat3_p">Platformă web flexibilă. Click dreapta pe orice simbol și selectează „Instrument Info" pentru a vedea orele de trading și specificațiile contractului.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMY / INSTRUCTOR -->
+<section id="academy" class="alt">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="ac_eyebrow">Manadi Academy</div>
+      <h2 data-t="ac_h2">Nu ești pregătit pentru evaluare? Învață mai întâi.</h2>
+      <p data-t="ac_p">Pe lângă conturile funded, oferim educație structurată în trading — pentru începători și avansați. Conținut educațional, nu semnale.</p>
+    </div>
+    <div class="academy-split">
+      <div class="reveal">
+        <h3 style="font-size:1.6rem;margin-bottom:6px" data-t="ac_side_h">Un traseu clar către evaluare</h3>
+        <p style="color:var(--text-dim)" data-t="ac_side_p">Academia Manadi te pregătește pas cu pas: de la primul grafic până la un plan de trading cu care poți aborda evaluarea cu încredere.</p>
+        <ul class="academy-list">
+          <li><span class="n">1</span><div><b data-t="ac_l1_h">Fundamente</b><span data-t="ac_l1_p">Cum funcționează piețele, terminologie, platforme și citirea graficelor.</span></div></li>
+          <li><span class="n">2</span><div><b data-t="ac_l2_h">Gestionarea riscului</b><span data-t="ac_l2_p">Poziționare, stop-loss, raport risc/recompensă — exact regulile care contează la evaluare.</span></div></li>
+          <li><span class="n">3</span><div><b data-t="ac_l3_h">Strategie & psihologie</b><span data-t="ac_l3_p">Strategii testate, disciplină și mentalitate pentru consistență pe termen lung.</span></div></li>
+          <li><span class="n">4</span><div><b data-t="ac_l4_h">Planul tău de trading</b><span data-t="ac_l4_p">Îți construiești propriul plan scris și înveți să-ți jurnalizezi deciziile.</span></div></li>
+        </ul>
+      </div>
+      <div class="academy-visual reveal">
+        <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:18px" data-t="ac_courses_h">Cursuri disponibile</div>
+        <div class="course-row"><div><div class="ct" data-t="ac_c1">Fundamentele tradingului</div><div class="cd" data-t="ac_c1d">18 lecții · 4 ore</div></div><span class="course-lvl" data-t="ac_beg">Începător</span></div>
+        <div class="course-row"><div><div class="ct" data-t="ac_c2">Risk management în profunzime</div><div class="cd" data-t="ac_c2d">12 lecții · 3 ore</div></div><span class="course-lvl" data-t="ac_beg">Începător</span></div>
+        <div class="course-row"><div><div class="ct" data-t="ac_c3">Strategii & structură de piață</div><div class="cd" data-t="ac_c3d">14 lecții · 5 ore</div></div><span class="course-lvl" data-t="ac_adv">Avansat</span></div>
+        <div class="course-row"><div><div class="ct" data-t="ac_c4">Psihologie & consistență</div><div class="cd" data-t="ac_c4d">10 lecții · 3 ore</div></div><span class="course-lvl" data-t="ac_adv">Avansat</span></div>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:22px" data-t="ac_btn">Vezi academia →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow" data-t="fo_eyebrow">Fondatorul</div>
+      <h2 data-t="fo_h2">Omul din spatele Manadi Funded</h2>
+    </div>
+    <div class="founder-card reveal">
+      <div class="founder-av">M</div>
+      <div class="founder-name">Manadi</div>
+      <div class="founder-role" data-t="fo_role">Founder · Manadi Trading Club · Timișoara, Romania</div>
+      <p data-t="fo_p1">Manadi Trading Club, cu sediul în Timișoara, România, este echipa din spatele Manadi Funded. Fondatorul — cunoscut simplu ca Manadi — este o figură publică activă pe toate canalele de social media. Fără mister offshore, fără echipă de management anonimă ascunsă în spatele unui domeniu.</p>
+      <p data-t="fo_p2">Manadi Funded a fost construit pe principiul că traderii merită să lucreze cu oameni pe care îi pot găsi, contacta și în care pot avea încredere.</p>
+      <div class="founder-quote">„Ai o problemă? O rezolvăm. Nu mai ai problemă."</div>
+    </div>
+  </div>
+</section>
+
+<!-- RISK -->
+<section class="risk">
+  <div class="wrap">
+    <h3 data-t="risk_h">Avertisment de risc</h3>
+    <p data-t="risk_1"><strong>Manadi Funded oferă conturi de trading evaluate și conținut educațional. Nu suntem consultant de investiții și nu oferim recomandări personalizate de investiții, semnale sau administrare de fonduri.</strong></p>
+    <p data-t="risk_2">Tranzacționarea de instrumente cu efect de levier (Forex, CFD) implică un risc ridicat de pierdere. Majoritatea conturilor retail pierd bani atunci când tranzacționează CFD-uri. Programele de evaluare se desfășoară într-un mediu de trading care poate fi simulat; consultă Trader Agreement-ul pentru detalii complete. Performanțele trecute nu garantează rezultate viitoare.</p>
+    <p data-t="risk_3">Nimic din acest site nu constituie consultanță financiară, de investiții, juridică sau fiscală. Înainte de a participa, evaluează-ți obiectivele, experiența și apetitul de risc.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="reveal">
+      <h2 data-t="cta_h">Dovedește-ți skill-ul. Tranzacționează cu capitalul nostru.</h2>
+      <p data-t="cta_p">O evaluare într-un singur pas. Reguli transparente. Profit share până la 90%. Începe astăzi.</p>
+      <a href="#plans" class="btn btn-primary" data-t="cta_btn">🚀 Start Your Evaluation</a>
+    </div>
+  </div>
+</section>
+
+</div><!-- /site-view -->
+
+<!-- LEGAL: TERMS -->
+<section class="legal" id="legal-terms">
+  <div class="wrap legal-body">
+    <button class="legal-back" onclick="showSite()">← <span data-t="lg_back">Înapoi la site</span></button>
+    <h1 data-t="terms_title">Termeni și Condiții</h1>
+    <div class="legal-updated" data-t="terms_updated">Ultima actualizare: [completează data]</div>
+
+    <p data-t="terms_intro">Bine ai venit la Manadi Funded. Prezentul document stabilește termenii și condițiile („Termenii") care guvernează accesul și utilizarea site-ului, a programelor de evaluare, a conturilor funded și a conținutului educațional oferite de Manadi Funded, operat de Manadi Trading Club („noi", „nouă", „Compania"). Prin utilizarea serviciilor noastre, confirmi că ai citit, ai înțeles și accepți acești Termeni.</p>
+
+    <h2 data-t="terms_1_h">1. Identificarea operatorului</h2>
+    <p data-t="terms_1_p">Serviciile sunt furnizate de Manadi Trading Club, cu sediul în Timișoara, România. [Completează: denumirea juridică completă a societății, forma juridică (SRL/PFA), numărul de înregistrare la Registrul Comerțului (J__/____/____), codul unic de înregistrare (CUI), adresa completă a sediului social și datele de contact.] Aceste informații sunt obligatorii și trebuie completate înainte de lansarea publică a site-ului.</p>
+
+    <h2 data-t="terms_2_h">2. Natura serviciilor</h2>
+    <p data-t="terms_2_p">Manadi Funded oferă: (a) programe de evaluare a abilităților de trading, în urma cărora traderii care îndeplinesc criteriile pot primi acces la un cont finanțat; și (b) conținut educațional în domeniul tradingului. Serviciile noastre NU constituie servicii de investiții, consultanță de investiții, intermediere sau administrare de portofolii în sensul legislației privind piețele de instrumente financiare. Nu oferim recomandări personalizate de investiții și nu executăm ordine în numele clienților în afara mediului programelor noastre.</p>
+    <p data-t="terms_2_p2">Programele de evaluare se pot desfășura într-un mediu de tranzacționare simulat. Detaliile privind natura conturilor (simulate sau reale) sunt specificate în Trader Agreement-ul aferent fiecărui cont.</p>
+
+    <h2 data-t="terms_3_h">3. Eligibilitate</h2>
+    <p data-t="terms_3_p">Pentru a utiliza serviciile trebuie să ai cel puțin 18 ani și capacitate deplină de exercițiu. Serviciile nu sunt destinate persoanelor din jurisdicții în care participarea ar încălca legislația locală. Ești responsabil să te asiguri că participarea ta este legală în jurisdicția ta.</p>
+
+    <h2 data-t="terms_4_h">4. Taxe și plăți</h2>
+    <p data-t="terms_4_p">Taxa de evaluare este unică și se achită la înscrierea într-un program. Prețurile afișate includ TVA, unde este aplicabil. Rambursarea taxei de evaluare se face exclusiv în condițiile prevăzute în Trader Agreement. Plățile sunt procesate prin furnizori de procesare a plăților terți, ale căror condiții se aplică suplimentar.</p>
+
+    <h2 data-t="terms_5_h">5. Reguli de trading și breach</h2>
+    <p data-t="terms_5_p">Condițiile de trecere a evaluării și regulile aplicabile conturilor funded (profit target, daily loss limit, max trailing drawdown, inactivity limit și altele) sunt cele afișate pe site și detaliate în Trader Agreement. Încălcarea unei reguli de tip „Hard Breach" atrage încheierea imediată a contului. Ne rezervăm dreptul de a modifica regulile, cu notificare prealabilă, pentru conturile viitoare.</p>
+
+    <h2 data-t="terms_6_h">6. Profit share și retrageri</h2>
+    <p data-t="terms_6_p">Repartizarea profitului (profit share) și frecvența retragerilor sunt cele specificate pentru fiecare tip de cont. Retragerile sunt condiționate de finalizarea verificării KYC și de respectarea integrală a regulilor. Ne rezervăm dreptul de a solicita documente suplimentare pentru conformitatea cu obligațiile legale de prevenire a spălării banilor.</p>
+
+    <h2 data-t="terms_7_h">7. Conținut educațional</h2>
+    <p data-t="terms_7_p">Conținutul educațional (cursuri, lecții, materiale) are scop exclusiv informativ și educațional. Nu constituie consultanță financiară sau de investiții și nu garantează niciun rezultat. Accesul la conținut se acordă conform planului achiziționat. Pentru conținut digital, vezi secțiunea privind dreptul de retragere.</p>
+
+    <h2 data-t="terms_8_h">8. Dreptul de retragere (conținut digital)</h2>
+    <p data-t="terms_8_p">Conform OUG nr. 34/2014, consumatorul are dreptul de a se retrage din contract în termen de 14 zile, fără justificare. În cazul conținutului digital furnizat pe un suport nematerial, acest drept se pierde dacă executarea a început cu acordul prealabil expres al consumatorului și cu confirmarea că acesta a luat cunoștință de pierderea dreptului de retragere. La achiziționarea accesului imediat, ți se va solicita un astfel de consimțământ expres.</p>
+
+    <h2 data-t="terms_9_h">9. Proprietate intelectuală</h2>
+    <p data-t="terms_9_p">Tot conținutul site-ului, materialele educaționale, brandul „Manadi Funded", logo-urile și materialele aferente sunt proprietatea Manadi Trading Club sau a licențiatorilor săi și sunt protejate de legislația privind drepturile de autor și mărcile. Nu ai dreptul de a reproduce, distribui sau revinde conținutul fără acord scris.</p>
+
+    <h2 data-t="terms_10_h">10. Limitarea răspunderii</h2>
+    <p data-t="terms_10_p">În limitele permise de lege, Manadi Trading Club nu răspunde pentru pierderi financiare rezultate din deciziile tale de trading, pentru întreruperi ale platformelor terțe sau pentru pierderi indirecte. Tradingul implică risc, iar deciziile îți aparțin.</p>
+
+    <h2 data-t="terms_11_h">11. Modificarea Termenilor</h2>
+    <p data-t="terms_11_p">Ne rezervăm dreptul de a actualiza acești Termeni. Versiunea în vigoare este cea publicată pe site la data utilizării. Continuarea utilizării serviciilor după modificare constituie acceptarea noilor Termeni.</p>
+
+    <h2 data-t="terms_12_h">12. Legea aplicabilă și soluționarea litigiilor</h2>
+    <p data-t="terms_12_p">Acești Termeni sunt guvernați de legea română. Litigiile se soluționează pe cale amiabilă, iar în lipsa unei soluții, de instanțele competente din România. Consumatorii pot recurge la platforma SOL (Soluționarea Online a Litigiilor) a Comisiei Europene și la ANPC.</p>
+
+    <h2 data-t="terms_13_h">13. Contact</h2>
+    <p data-t="terms_13_p">Pentru întrebări privind acești Termeni: [completează adresa de email de contact și, opțional, un formular de contact]. Documentul de față este un model și trebuie revizuit de un avocat înainte de utilizarea comercială.</p>
+  </div>
+</section>
+
+<!-- LEGAL: PRIVACY -->
+<section class="legal" id="legal-privacy">
+  <div class="wrap legal-body">
+    <button class="legal-back" onclick="showSite()">← <span data-t="lg_back">Înapoi la site</span></button>
+    <h1 data-t="priv_title">Politica de Confidențialitate</h1>
+    <div class="legal-updated" data-t="priv_updated">Ultima actualizare: [completează data]</div>
+
+    <p data-t="priv_intro">Manadi Trading Club („noi", „operatorul") respectă confidențialitatea datelor tale cu caracter personal și le prelucrează în conformitate cu Regulamentul (UE) 2016/679 (GDPR) și cu legislația română aplicabilă. Prezenta politică explică ce date colectăm, de ce, cum le folosim și ce drepturi ai.</p>
+
+    <h2 data-t="priv_1_h">1. Operatorul de date</h2>
+    <p data-t="priv_1_p">Operatorul datelor tale este Manadi Trading Club, cu sediul în Timișoara, România. [Completează: denumirea juridică completă, CUI, adresa și datele de contact ale operatorului, precum și, dacă este cazul, datele responsabilului cu protecția datelor (DPO).]</p>
+
+    <h2 data-t="priv_2_h">2. Ce date colectăm</h2>
+    <p data-t="priv_2_p">Putem colecta următoarele categorii de date:</p>
+    <ul>
+      <li data-t="priv_2_l1"><strong>Date de identificare și contact:</strong> nume, prenume, email, număr de telefon, adresă.</li>
+      <li data-t="priv_2_l2"><strong>Date de verificare (KYC):</strong> copie act de identitate și alte documente necesare conformității legale, pentru conturile funded.</li>
+      <li data-t="priv_2_l3"><strong>Date de plată:</strong> procesate prin furnizori terți; nu stocăm datele complete ale cardului.</li>
+      <li data-t="priv_2_l4"><strong>Date de utilizare:</strong> activitatea de trading în cadrul programelor, progresul la cursuri, interacțiunea cu site-ul.</li>
+      <li data-t="priv_2_l5"><strong>Date tehnice:</strong> adresă IP, tip de dispozitiv, browser, colectate prin cookie-uri.</li>
+    </ul>
+
+    <h2 data-t="priv_3_h">3. Scopurile și temeiurile prelucrării</h2>
+    <ul>
+      <li data-t="priv_3_l1"><strong>Executarea contractului</strong> (art. 6(1)(b) GDPR): furnizarea conturilor de evaluare, funded și a cursurilor.</li>
+      <li data-t="priv_3_l2"><strong>Obligații legale</strong> (art. 6(1)(c) GDPR): verificarea KYC, prevenirea spălării banilor, obligații fiscale.</li>
+      <li data-t="priv_3_l3"><strong>Interes legitim</strong> (art. 6(1)(f) GDPR): îmbunătățirea serviciilor, securitatea site-ului, prevenirea fraudelor.</li>
+      <li data-t="priv_3_l4"><strong>Consimțământ</strong> (art. 6(1)(a) GDPR): comunicări de marketing, cookie-uri neesențiale.</li>
+    </ul>
+
+    <h2 data-t="priv_4_h">4. Cât timp păstrăm datele</h2>
+    <p data-t="priv_4_p">Păstrăm datele pe durata relației contractuale și ulterior atât cât este necesar pentru îndeplinirea obligațiilor legale (de exemplu, documentele financiare și KYC se păstrează conform termenelor legale de arhivare). După expirarea acestor termene, datele sunt șterse sau anonimizate.</p>
+
+    <h2 data-t="priv_5_h">5. Cui divulgăm datele</h2>
+    <p data-t="priv_5_p">Putem divulga date către: furnizori de platforme de trading, procesatori de plăți, furnizori de verificare KYC, furnizori de servicii IT și hosting, precum și către autorități, atunci când legea o impune. Toți împuterniciții prelucrează datele pe baza unor contracte care asigură protecția lor.</p>
+
+    <h2 data-t="priv_6_h">6. Transferuri internaționale</h2>
+    <p data-t="priv_6_p">Dacă unii furnizori sunt situați în afara Spațiului Economic European, transferurile se realizează pe baza garanțiilor prevăzute de GDPR (clauze contractuale standard sau decizii de adecvare).</p>
+
+    <h2 data-t="priv_7_h">7. Drepturile tale</h2>
+    <p data-t="priv_7_p">Conform GDPR, ai dreptul de: acces la date, rectificare, ștergere („dreptul de a fi uitat"), restricționarea prelucrării, portabilitatea datelor, opoziție la prelucrare și retragerea consimțământului în orice moment. Ai dreptul de a depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).</p>
+    <p data-t="priv_7_p2">Pentru exercitarea drepturilor, ne poți contacta la: [completează adresa de email dedicată protecției datelor].</p>
+
+    <h2 data-t="priv_8_h">8. Cookie-uri</h2>
+    <p data-t="priv_8_p">Site-ul folosește cookie-uri esențiale pentru funcționare și, cu consimțământul tău, cookie-uri de analiză și marketing. Poți gestiona preferințele prin bannerul de cookie-uri și din setările browserului. Detalii complete în Politica de Cookie-uri.</p>
+
+    <h2 data-t="priv_9_h">9. Securitatea datelor</h2>
+    <p data-t="priv_9_p">Aplicăm măsuri tehnice și organizatorice rezonabile pentru a proteja datele împotriva accesului neautorizat, pierderii sau divulgării. Cu toate acestea, niciun sistem nu este complet sigur, iar transmiterea datelor pe internet se face pe propriul risc.</p>
+
+    <h2 data-t="priv_10_h">10. Modificări</h2>
+    <p data-t="priv_10_p">Putem actualiza această politică. Versiunea în vigoare este cea publicată pe site. Acest document este un model și trebuie revizuit de un specialist în protecția datelor înainte de utilizarea comercială.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="nav-brand"><span class="brand-mark">M</span><span>Manadi Funded</span></div>
+        <p data-t="foot_about">Prop firm forex/CFD și academie de trading din Timișoara, România. Reguli transparente, fondator real, profit share până la 90%. Powered by Manadi Trading Club.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-t="foot_c1">Trading</h4>
+        <a onclick="go('how')" data-t="foot_c1_1">Cum funcționează</a>
+        <a onclick="go('rules')" data-t="foot_c1_2">Reguli</a>
+        <a onclick="go('plans')" data-t="foot_c1_3">Conturi</a>
+        <a onclick="go('platforms')" data-t="foot_c1_4">Platforme</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-t="foot_c2">Companie</h4>
+        <a onclick="go('academy')" data-t="foot_c2_1">Academie</a>
+        <a onclick="go('founder')" data-t="foot_c2_2">Fondator</a>
+        <a href="#" data-t="foot_c2_3">Contact</a>
+        <a href="#" data-t="foot_c2_4">Blog</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-t="foot_c3">Legal</h4>
+        <a onclick="showTerms()" data-t="foot_c3_1">Termeni și condiții</a>
+        <a onclick="showPrivacy()" data-t="foot_c3_2">Politica de confidențialitate</a>
+        <a href="#" data-t="foot_c3_3">Politica cookie</a>
+        <a onclick="go('top')" data-t="foot_c3_4">Avertisment de risc</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Manadi Funded · Manadi Trading Club. <span data-t="foot_rights">Toate drepturile rezervate.</span></span>
+      <span data-t="foot_disc">Tradingul implică risc. Nu este consultanță de investiții.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============ TRANSLATIONS ============ */
+const I18N={en:{
+  nav_how:"How it works",nav_rules:"Rules",nav_plans:"Accounts",nav_academy:"Academy",nav_founder:"Founder",nav_cta:"Start Evaluation",
+  hero_badge:"Manadi Funded · Powered by Manadi Trading Club · Timișoara, Romania",
+  hero_h1:'Your Skills.<br><span class="lime">Our Capital.</span>',
+  hero_lead:"Prove your edge on Forex/CFDs through one clear evaluation. Pass, get funded, trade with Manadi Funded's capital and keep the majority of your profits. Transparent rules, no hidden traps.",
+  hero_cta1:"🚀 Start Your Evaluation",hero_cta2:"See How It Works →",
+  hs1:"Profit Target",hs2:"Daily Loss Limit",hs3:"Max Drawdown",hs4:"Leverage (Forex)",
+  strip_1:"Transparent Rules",strip_2:"Timișoara, Romania",strip_3:"Forex/CFDs",strip_4:"Profit Share up to 90%",
+  why_eyebrow:"Why Manadi Funded",why_h2:"Built differently",why_p:"A prop firm run by a real person, in a real city, with full transparency.",
+  why1_h:"Real Founder, Real Face",why1_p:"Manadi is a public figure active across all social media channels. No offshore anonymity, no shell company. You always know who is behind Manadi Funded.",
+  why2_h:"Based in Romania",why2_p:"Manadi Funded is operated by Manadi Trading Club, headquartered in Timișoara, Romania. Transparent, local, and accountable.",
+  why3_h:"Got a Problem? We Solve It.",why3_p:"Direct access to support. No runaround. If you have an issue, Manadi Funded deals with it head-on. That's the Manadi way.",
+  why4_h:"Clear, Simple Rules",why4_p:"One-step evaluation. No hidden traps. The same rules apply on Assessment and Funded accounts — you know exactly where you stand at all times.",
+  why5_h:"Real-Time Dashboard",why5_p:"Your trader dashboard updates metrics roughly every 60 seconds. Monitor your drawdown, profit target, and account health without surprises.",
+  why6_h:"Fast Delivery",why6_p:"After you pass KYC and sign the Trader Agreement, you receive your funded account within 24–48 business hours. No unnecessary delays.",
+  how_eyebrow:"One-step process",how_h2:"How you get funded",how_p:"A single-phase evaluation — no extra steps, no second guessing. Pass once, trade with our capital.",
+  how1_h:"Choose Your Account Size",how1_p:"Select from $10K to $200K account sizes. Pick the tier that matches your trading style and risk appetite. Pay the one-time assessment fee and get instant access.",
+  how2_h:"Pass the One-Step Evaluation",how2_p:"Hit the 10% profit target while keeping your daily loss within 5% and staying above the 6% max trailing drawdown level. No minimum trading days. No time limit.",
+  how3_h:"Get Funded & Get Paid",how3_p:"Complete KYC verification and sign your Trader Agreement. Receive your funded account within 24–48 business hours. Trade with no profit target and request withdrawals every 30 days.",
+  rules_eyebrow:"Trading rules",rules_h2:"Trading rules summary",rules_p:"The same rules apply to both Assessment and Funded accounts — except the Funded Account has no profit target.",
+  ra_h:"Assessment Rules",
+  ra1_k:"Profit Target",ra1_v:"10% of starting balance",ra2_k:"Daily Loss Limit",ra2_v:"5% (Hard Breach)",ra3_k:"Max Trailing Drawdown",ra3_v:"6% of balance high-water (Hard Breach)",ra4_k:"Inactivity Limit",ra4_v:"30 consecutive days (Hard Breach)",ra5_k:"Minimum Trading Days",ra5_v:"None",ra6_k:"Maximum Time Limit",ra6_v:"None",ra7_k:"Leverage (Forex/Metals)",ra7_v:"Up to 1:20",ra8_k:"Flat for Weekend",ra8_v:"Yes — close by 3:45 PM EST Fri (Soft Breach)",
+  rf_h:"Funded Account Rules",
+  rf1_k:"Profit Target",rf1_v:"None — trade freely",rf2_k:"Daily Loss Limit",rf2_v:"5% (Hard Breach)",rf3_k:"Max Trailing Drawdown",rf3_v:"6% — locks at starting balance after 6% gain",rf4_k:"Inactivity Limit",rf4_v:"30 consecutive days (Hard Breach)",rf5_k:"Profit Share (Standard)",rf5_v:"75% to trader",rf6_k:"Profit Share (Add-on)",rf6_v:"90% to trader",rf7_k:"Withdrawal Frequency",rf7_v:"First anytime; then every 30 days",rf8_k:"Account Delivery",rf8_v:"24–48 business hours after KYC",
+  note1_h:"Daily Loss Limit — how it's calculated:",note1_p:"Resets at 5:00 PM EST daily. Calculated from the greater of your prior day's closing balance or closing equity. If you had open profitable positions at reset, the equity figure is used — meaning the limit is higher. A 5% drop from that figure is your breach level for the next session.",
+  plans_eyebrow:"One-Step Plans",plans_h2:"Choose your account size",plans_p:"All plans share the same one-step rules. One profit target. One evaluation phase. Start trading.",
+  pl_starter:"Starter",pl_pro:"Pro",pl_elite:"Elite",pl_master:"Master",pl_fee:"assessment fee",pl_once:"one-time payment",pl_pop:"Popular",
+  pl_c1:"10% profit target",pl_c2:"75–90% profit share",pl_c3:"Leverage up to 1:20",pl_c4:"No time limit",pl_btn:"Start Evaluation",
+  plans_foot:"Displayed fees are indicative. The assessment fee is one-time and refundable per the Trader Agreement.",
+  plat_eyebrow:"Supported platforms",plat_h2:"Trade on your platform",plat_p:"Manadi Funded is integrated with three industry-leading platforms for Forex/CFD trading.",
+  plat1_p:"Modern web & mobile platform. Fast execution with full symbol info — click symbol to expand, select \"Info\" to view trading hours.",
+  plat2_p:"Professional multi-asset platform. Navigate to the Symbol Window and scroll down to see \"Market Hours\" for your selected instrument.",
+  plat3_p:"Flexible web-based platform. Right-click any symbol and select \"Instrument Info\" to view trading hours and contract specs.",
+  ac_eyebrow:"Manadi Academy",ac_h2:"Not ready for the evaluation? Learn first.",ac_p:"Alongside funded accounts, we offer structured trading education — for beginners and advanced traders. Educational content, not signals.",
+  ac_side_h:"A clear path to the evaluation",ac_side_p:"Manadi Academy prepares you step by step: from your first chart to a trading plan you can take into the evaluation with confidence.",
+  ac_l1_h:"Fundamentals",ac_l1_p:"How markets work, terminology, platforms and reading charts.",
+  ac_l2_h:"Risk management",ac_l2_p:"Position sizing, stop-loss, risk/reward — exactly the rules that matter in the evaluation.",
+  ac_l3_h:"Strategy & psychology",ac_l3_p:"Tested strategies, discipline and mindset for long-term consistency.",
+  ac_l4_h:"Your trading plan",ac_l4_p:"You build your own written plan and learn to journal your decisions.",
+  ac_courses_h:"Available courses",ac_c1:"Trading fundamentals",ac_c1d:"18 lessons · 4 hours",ac_c2:"Risk management in depth",ac_c2d:"12 lessons · 3 hours",ac_c3:"Strategy & market structure",ac_c3d:"14 lessons · 5 hours",ac_c4:"Psychology & consistency",ac_c4d:"10 lessons · 3 hours",ac_beg:"Beginner",ac_adv:"Advanced",ac_btn:"See the academy →",
+  fo_eyebrow:"The founder",fo_h2:"The person behind Manadi Funded",fo_role:"Founder · Manadi Trading Club · Timișoara, Romania",
+  fo_p1:"Manadi Trading Club, based in Timișoara, Romania, is the team behind Manadi Funded. The founder — known simply as Manadi — is a public figure active across all social media channels. No offshore mystery, no anonymous management team hiding behind a domain.",
+  fo_p2:"Manadi Funded was built on the principle that traders deserve to work with people they can actually find, contact, and trust.",
+  risk_h:"Risk warning",
+  risk_1:"<strong>Manadi Funded provides evaluated trading accounts and educational content. We are not an investment advisor and do not offer personalized investment recommendations, signals or fund management.</strong>",
+  risk_2:"Trading leveraged instruments (Forex, CFDs) involves a high risk of loss. Most retail accounts lose money when trading CFDs. Evaluation programs may run in a simulated trading environment; see the Trader Agreement for full details. Past performance does not guarantee future results.",
+  risk_3:"Nothing on this site constitutes financial, investment, legal or tax advice. Before participating, assess your objectives, experience and risk appetite.",
+  cta_h:"Prove your skill. Trade with our capital.",cta_p:"A one-step evaluation. Transparent rules. Profit share up to 90%. Start today.",cta_btn:"🚀 Start Your Evaluation",
+  foot_about:"Forex/CFD prop firm and trading academy from Timișoara, Romania. Transparent rules, real founder, profit share up to 90%. Powered by Manadi Trading Club.",
+  foot_c1:"Trading",foot_c1_1:"How it works",foot_c1_2:"Rules",foot_c1_3:"Accounts",foot_c1_4:"Platforms",
+  foot_c2:"Company",foot_c2_1:"Academy",foot_c2_2:"Founder",foot_c2_3:"Contact",foot_c2_4:"Blog",
+  foot_c3:"Legal",foot_c3_1:"Terms & Conditions",foot_c3_2:"Privacy Policy",foot_c3_3:"Cookie Policy",foot_c3_4:"Risk Warning",
+  foot_rights:"All rights reserved.",foot_disc:"Trading involves risk. Not investment advice.",
+  lg_back:"Back to site",
+  /* TERMS */
+  terms_title:"Terms & Conditions",terms_updated:"Last updated: [fill in date]",
+  terms_intro:"Welcome to Manadi Funded. This document sets out the terms and conditions (the \"Terms\") governing access to and use of the website, evaluation programs, funded accounts and educational content provided by Manadi Funded, operated by Manadi Trading Club (\"we\", \"us\", \"the Company\"). By using our services, you confirm that you have read, understood and accept these Terms.",
+  terms_1_h:"1. Operator identification",terms_1_p:"The services are provided by Manadi Trading Club, headquartered in Timișoara, Romania. [Fill in: the full legal name of the company, legal form (SRL/PFA), Trade Register number (J__/____/____), unique registration code (CUI), full registered address and contact details.] This information is mandatory and must be completed before the public launch of the site.",
+  terms_2_h:"2. Nature of services",terms_2_p:"Manadi Funded offers: (a) trading skill evaluation programs, following which traders meeting the criteria may receive access to a funded account; and (b) educational content in the field of trading. Our services do NOT constitute investment services, investment advice, brokerage or portfolio management within the meaning of financial markets legislation. We do not provide personalized investment recommendations and do not execute orders on behalf of clients outside our program environment.",
+  terms_2_p2:"Evaluation programs may run in a simulated trading environment. Details regarding the nature of accounts (simulated or real) are specified in the Trader Agreement for each account.",
+  terms_3_h:"3. Eligibility",terms_3_p:"To use the services you must be at least 18 years old and have full legal capacity. The services are not intended for persons in jurisdictions where participation would breach local law. You are responsible for ensuring your participation is lawful in your jurisdiction.",
+  terms_4_h:"4. Fees and payments",terms_4_p:"The evaluation fee is one-time and paid upon enrolment in a program. Displayed prices include VAT where applicable. Refunds of the evaluation fee are made solely under the conditions set out in the Trader Agreement. Payments are processed via third-party payment processors, whose terms apply additionally.",
+  terms_5_h:"5. Trading rules and breach",terms_5_p:"The conditions for passing the evaluation and the rules applicable to funded accounts (profit target, daily loss limit, max trailing drawdown, inactivity limit and others) are those displayed on the site and detailed in the Trader Agreement. A \"Hard Breach\" of a rule results in immediate account termination. We reserve the right to amend the rules, with prior notice, for future accounts.",
+  terms_6_h:"6. Profit share and withdrawals",terms_6_p:"Profit share and withdrawal frequency are those specified for each account type. Withdrawals are conditional upon completion of KYC verification and full compliance with the rules. We reserve the right to request additional documents for compliance with anti-money-laundering obligations.",
+  terms_7_h:"7. Educational content",terms_7_p:"Educational content (courses, lessons, materials) is for informational and educational purposes only. It does not constitute financial or investment advice and does not guarantee any result. Access to content is granted according to the purchased plan. For digital content, see the section on the right of withdrawal.",
+  terms_8_h:"8. Right of withdrawal (digital content)",terms_8_p:"Under Romanian GEO no. 34/2014, the consumer has the right to withdraw from the contract within 14 days, without justification. For digital content supplied on an intangible medium, this right is lost if performance began with the consumer's prior express consent and acknowledgment that the right of withdrawal is thereby lost. When purchasing immediate access, you will be asked for such express consent.",
+  terms_9_h:"9. Intellectual property",terms_9_p:"All website content, educational materials, the \"Manadi Funded\" brand, logos and related materials are the property of Manadi Trading Club or its licensors and are protected by copyright and trademark law. You may not reproduce, distribute or resell the content without written consent.",
+  terms_10_h:"10. Limitation of liability",terms_10_p:"To the extent permitted by law, Manadi Trading Club is not liable for financial losses resulting from your trading decisions, for interruptions of third-party platforms, or for indirect losses. Trading involves risk, and the decisions are yours.",
+  terms_11_h:"11. Amendment of Terms",terms_11_p:"We reserve the right to update these Terms. The version in force is the one published on the site at the time of use. Continued use of the services after amendment constitutes acceptance of the new Terms.",
+  terms_12_h:"12. Governing law and dispute resolution",terms_12_p:"These Terms are governed by Romanian law. Disputes are resolved amicably, and failing a solution, by the competent courts in Romania. Consumers may use the European Commission's ODR (Online Dispute Resolution) platform and the ANPC.",
+  terms_13_h:"13. Contact",terms_13_p:"For questions regarding these Terms: [fill in the contact email address and, optionally, a contact form]. This document is a template and must be reviewed by a lawyer before commercial use.",
+  /* PRIVACY */
+  priv_title:"Privacy Policy",priv_updated:"Last updated: [fill in date]",
+  priv_intro:"Manadi Trading Club (\"we\", \"the operator\") respects the privacy of your personal data and processes it in accordance with Regulation (EU) 2016/679 (GDPR) and applicable Romanian law. This policy explains what data we collect, why, how we use it and what rights you have.",
+  priv_1_h:"1. Data controller",priv_1_p:"The controller of your data is Manadi Trading Club, headquartered in Timișoara, Romania. [Fill in: the full legal name, CUI, address and contact details of the controller, and where applicable the details of the data protection officer (DPO).]",
+  priv_2_h:"2. What data we collect",priv_2_p:"We may collect the following categories of data:",
+  priv_2_l1:"<strong>Identification and contact data:</strong> first name, last name, email, phone number, address.",
+  priv_2_l2:"<strong>Verification data (KYC):</strong> copy of ID and other documents needed for legal compliance, for funded accounts.",
+  priv_2_l3:"<strong>Payment data:</strong> processed by third parties; we do not store full card details.",
+  priv_2_l4:"<strong>Usage data:</strong> trading activity within the programs, course progress, interaction with the site.",
+  priv_2_l5:"<strong>Technical data:</strong> IP address, device type, browser, collected via cookies.",
+  priv_3_h:"3. Purposes and legal bases",
+  priv_3_l1:"<strong>Contract performance</strong> (Art. 6(1)(b) GDPR): providing evaluation, funded accounts and courses.",
+  priv_3_l2:"<strong>Legal obligations</strong> (Art. 6(1)(c) GDPR): KYC verification, anti-money-laundering, tax obligations.",
+  priv_3_l3:"<strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): improving services, site security, fraud prevention.",
+  priv_3_l4:"<strong>Consent</strong> (Art. 6(1)(a) GDPR): marketing communications, non-essential cookies.",
+  priv_4_h:"4. How long we keep data",priv_4_p:"We keep data for the duration of the contractual relationship and afterwards for as long as necessary to fulfil legal obligations (for example, financial and KYC documents are kept per statutory archiving periods). After these periods expire, data is deleted or anonymized.",
+  priv_5_h:"5. Who we disclose data to",priv_5_p:"We may disclose data to: trading platform providers, payment processors, KYC verification providers, IT and hosting service providers, and authorities where required by law. All processors handle data under contracts ensuring its protection.",
+  priv_6_h:"6. International transfers",priv_6_p:"If some providers are located outside the European Economic Area, transfers are carried out on the basis of safeguards provided by the GDPR (standard contractual clauses or adequacy decisions).",
+  priv_7_h:"7. Your rights",priv_7_p:"Under the GDPR, you have the right to: access, rectification, erasure (\"right to be forgotten\"), restriction of processing, data portability, objection to processing, and withdrawal of consent at any time. You have the right to lodge a complaint with the National Supervisory Authority for Personal Data Processing (ANSPDCP).",
+  priv_7_p2:"To exercise your rights, you can contact us at: [fill in a dedicated data protection email address].",
+  priv_8_h:"8. Cookies",priv_8_p:"The site uses essential cookies for operation and, with your consent, analytics and marketing cookies. You can manage preferences via the cookie banner and browser settings. Full details in the Cookie Policy.",
+  priv_9_h:"9. Data security",priv_9_p:"We apply reasonable technical and organizational measures to protect data against unauthorized access, loss or disclosure. However, no system is entirely secure, and data transmission over the internet is at your own risk.",
+  priv_10_h:"10. Changes",priv_10_p:"We may update this policy. The version in force is the one published on the site. This document is a template and must be reviewed by a data protection specialist before commercial use."
+}};
+
+const els=document.querySelectorAll('[data-t]');
+const originals={};
+els.forEach((el,i)=>{el.dataset.i=i;originals[i]=el.innerHTML});
+let curLang='ro';
+function setLang(lang){
+  curLang=lang;document.documentElement.lang=lang;
+  els.forEach(el=>{
+    const key=el.dataset.t;
+    if(lang==='en'&&I18N.en[key]!==undefined)el.innerHTML=I18N.en[key];
+    else el.innerHTML=originals[el.dataset.i];
+  });
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* ============ VIEW SWITCH (site / legal) ============ */
+const siteView=document.getElementById('siteview');
+const termsPage=document.getElementById('legal-terms');
+const privPage=document.getElementById('legal-privacy');
+function showSite(){siteView.classList.remove('hide');termsPage.classList.remove('show');privPage.classList.remove('show');window.scrollTo({top:0});}
+function showTerms(){siteView.classList.add('hide');privPage.classList.remove('show');termsPage.classList.add('show');window.scrollTo({top:0});}
+function showPrivacy(){siteView.classList.add('hide');termsPage.classList.remove('show');privPage.classList.add('show');window.scrollTo({top:0});}
+function go(id){showSite();setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});},60);}
+
+/* ============ ACCORDION ============ */
+document.querySelectorAll('.acc-item').forEach(item=>{
+  const q=item.querySelector('.acc-q');const a=item.querySelector('.acc-a');
+  q.addEventListener('click',()=>{const open=item.classList.contains('open');item.classList.toggle('open');a.style.maxHeight=open?null:a.scrollHeight+40+'px';});
+});
+
+/* ============ REVEAL ============ */
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ============ MOBILE NAV ============ */
+const navToggle=document.getElementById('navtoggle');const navLinks=document.getElementById('navlinks');
+navToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
